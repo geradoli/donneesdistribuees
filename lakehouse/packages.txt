@@ -1,0 +1,28 @@
+run ubuntu on PowerShell:
+wsl.exe -d Ubuntu
+
+cd /mnt/c/Users/doliv/Downloads/Projet_final/lakehouse && \
+rm -rf .venv && \
+python3 -m venv .venv && \
+source .venv/bin/activate && \
+pip install --upgrade pip && \
+pip install pyspark delta-spark pandas pyarrow && \
+which pip
+
+
+2-Install Java in WSL because Kafka needs Java:
+sudo apt update
+sudo apt install -y openjdk-17-jdk
+java -version
+
+# 1. Lot 1 (octobre)
+
+python 01_bronze.py --batch-id 1 --date-to 2026-11-01
+
+python 02_silver.py --batch-id 1
+python 03_gold.py
+
+# 2. Lot 2 (novembre)
+python 01_bronze.py --batch-id 2 --date-from 2026-11-01 --no-reference
+python 02_silver.py --batch-id 2
+python 03_gold.py

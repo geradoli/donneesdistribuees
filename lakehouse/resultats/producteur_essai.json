@@ -1,0 +1,61 @@
+{
+  "tag": "essai",
+  "params": {
+    "rate": 50.0,
+    "ramp_to": null,
+    "duration": 10.0,
+    "orders_ratio": 0.1,
+    "late_frac": 0.0,
+    "late_min": 30,
+    "late_max": 600,
+    "dup_frac": 0.0,
+    "invalid_frac": 0.0,
+    "skew_frac": 0.0,
+    "hot_product": "P00042",
+    "watermark_s": 120,
+    "raw": "./donnees_brutes",
+    "seed": 42,
+    "tag": "essai",
+    "dry_run": false
+  },
+  "start_ms": 1797950676941,
+  "end_ms": 1797950686974,
+  "elapsed_s": 10.03,
+  "messages_total": 596,
+  "debit_reel_msgs_s": 59.4,
+  "debit_reel_clics_s": 49.8,
+  "topics": {
+    "clicks": {
+      "sent": 500,
+      "unique_valid": 500,
+      "dup_sent": 0,
+      "invalid_sent": 0,
+      "late_sent": 0,
+      "late_beyond_wm": 0,
+      "delivered": 500,
+      "delivery_errors": 0
+    },
+    "orders": {
+      "sent": 50,
+      "unique_valid": 50,
+      "dup_sent": 0,
+      "invalid_sent": 0,
+      "late_sent": 0,
+      "late_beyond_wm": 0,
+      "delivered": 50,
+      "delivery_errors": 0
+    },
+    "payments": {
+      "sent": 46,
+      "unique_valid": 46,
+      "dup_sent": 0,
+      "invalid_sent": 0,
+      "late_sent": 0,
+      "late_beyond_wm": 0,
+      "delivered": 46,
+      "delivery_errors": 0,
+      "amount_valide_total": 15683.740000000002,
+      "amount_valide_late_beyond_wm": 0.0
+    }
+  }
+}

@@ -1,0 +1,253 @@
+payment_id,order_id,montant,statut,moyen,date_paiement,erreur
+PAY0000002,O0000002,,echoue,carte,2026-10-01 00:12:00,valeur NULL dans une colonne NOT NULL
+PAY0000050,O9999999,33.34,valide,carte,2026-10-01 01:23:47,order_id absent de la table parente
+PAY0000053,O0000053,,valide,carte,2026-10-01 01:26:39,valeur NULL dans une colonne NOT NULL
+PAY0000109,O9999999,38.11,valide,carte,2026-10-01 02:47:12,order_id absent de la table parente
+PAY0000177,O0000177,,valide,carte,2026-10-01 04:31:31,valeur NULL dans une colonne NOT NULL
+PAY0000436,O9999999,128.13,valide,carte,2026-10-01 12:05:19,order_id absent de la table parente
+PAY0000674,O9999999,9.15,valide,carte,2026-10-01 19:02:39,order_id absent de la table parente
+PAY0001017,O9999999,143.08,valide,carte,2026-10-02 04:32:16,order_id absent de la table parente
+PAY0001130,O0001130,,valide,carte,2026-10-02 07:23:19,valeur NULL dans une colonne NOT NULL
+PAY0001287,O0001287,,valide,paypal,2026-10-02 11:46:21,valeur NULL dans une colonne NOT NULL
+PAY0001449,O9999999,658.84,valide,carte,2026-10-02 16:52:10,order_id absent de la table parente
+PAY0001552,O9999999,103.68,valide,paypal,2026-10-02 19:30:50,order_id absent de la table parente
+PAY0001661,O9999999,147.85,valide,carte,2026-10-02 22:25:26,order_id absent de la table parente
+PAY0001736,O9999999,129.36,valide,carte,2026-10-03 00:16:24,order_id absent de la table parente
+PAY0001773,O0001773,,echoue,paypal,2026-10-03 01:27:15,valeur NULL dans une colonne NOT NULL
+PAY0002087,O0002087,,valide,carte,2026-10-03 10:40:14,valeur NULL dans une colonne NOT NULL
+PAY0002568,O9999999,49.8,echoue,carte,2026-10-04 01:00:57,order_id absent de la table parente
+PAY0002643,O9999999,128.34,valide,paypal,2026-10-04 03:10:58,order_id absent de la table parente
+PAY0003043,O9999999,258.77,valide,carte,2026-10-04 15:14:56,order_id absent de la table parente
+PAY0003056,O9999999,92.16,valide,paypal,2026-10-04 15:33:59,order_id absent de la table parente
+PAY0003195,O9999999,157.38,valide,paypal,2026-10-04 19:48:23,order_id absent de la table parente
+PAY0003710,O9999999,304.55,valide,carte,2026-10-05 10:16:57,order_id absent de la table parente
+PAY0003804,O0003804,,valide,paypal,2026-10-05 13:31:42,valeur NULL dans une colonne NOT NULL
+PAY0003807,O0003807,,valide,carte,2026-10-05 13:31:20,valeur NULL dans une colonne NOT NULL
+PAY0003952,O9999999,158.37,valide,paypal,2026-10-05 17:43:24,order_id absent de la table parente
+PAY0004031,O0004031,,en_cours,carte,2026-10-05 19:52:45,valeur NULL dans une colonne NOT NULL
+PAY0004260,O9999999,57.1,valide,carte,2026-10-06 02:14:24,order_id absent de la table parente
+PAY0004480,O0004480,,valide,carte,2026-10-06 07:49:44,valeur NULL dans une colonne NOT NULL
+PAY0004628,O0004628,,valide,carte,2026-10-06 11:36:58,valeur NULL dans une colonne NOT NULL
+PAY0004981,O9999999,47.15,valide,carte,2026-10-06 21:22:23,order_id absent de la table parente
+PAY0005272,O0005272,,valide,carte,2026-10-07 05:31:08,valeur NULL dans une colonne NOT NULL
+PAY0005418,O9999999,227.18,valide,carte,2026-10-07 09:30:32,order_id absent de la table parente
+PAY0005473,O0005473,,valide,carte,2026-10-07 11:09:20,valeur NULL dans une colonne NOT NULL
+PAY0005601,O0005601,,valide,carte,2026-10-07 14:15:50,valeur NULL dans une colonne NOT NULL
+PAY0006193,O0006193,,valide,carte,2026-10-08 08:30:23,valeur NULL dans une colonne NOT NULL
+PAY0006391,O0006391,,valide,paypal,2026-10-08 14:49:08,valeur NULL dans une colonne NOT NULL
+PAY0006601,O9999999,52.53,en_cours,carte,2026-10-08 21:33:15,order_id absent de la table parente
+PAY0007133,O0007133,,valide,carte,2026-10-09 13:14:02,valeur NULL dans une colonne NOT NULL
+PAY0007263,O9999999,251.7,valide,paypal,2026-10-09 16:24:03,order_id absent de la table parente
+PAY0007629,O9999999,24.01,valide,carte,2026-10-10 03:45:47,order_id absent de la table parente
+PAY0008045,O0008045,,valide,carte,2026-10-10 15:49:25,valeur NULL dans une colonne NOT NULL
+PAY0008050,O0008050,,valide,carte,2026-10-10 15:58:45,valeur NULL dans une colonne NOT NULL
+PAY0008279,O0008279,,valide,paypal,2026-10-10 22:17:16,valeur NULL dans une colonne NOT NULL
+PAY0008401,O0008401,,valide,carte,2026-10-11 01:51:53,valeur NULL dans une colonne NOT NULL
+PAY0008489,O9999999,122.71,valide,carte,2026-10-11 04:26:28,order_id absent de la table parente
+PAY0008503,O0008503,,valide,carte,2026-10-11 04:28:47,valeur NULL dans une colonne NOT NULL
+PAY0008667,O9999999,96.54,valide,carte,2026-10-11 09:34:01,order_id absent de la table parente
+PAY0008672,O0008672,,valide,paypal,2026-10-11 09:42:30,valeur NULL dans une colonne NOT NULL
+PAY0008725,O0008725,,en_cours,carte,2026-10-11 11:01:26,valeur NULL dans une colonne NOT NULL
+PAY0008903,O0008903,,valide,paypal,2026-10-11 15:52:00,valeur NULL dans une colonne NOT NULL
+PAY0009051,O9999999,386.5,valide,paypal,2026-10-11 20:27:03,order_id absent de la table parente
+PAY0009175,O9999999,68.36,valide,paypal,2026-10-12 00:22:30,order_id absent de la table parente
+PAY0009212,O0009212,,valide,paypal,2026-10-12 01:28:03,valeur NULL dans une colonne NOT NULL
+PAY0009351,O9999999,207.72,valide,carte,2026-10-12 05:55:31,order_id absent de la table parente
+PAY0009523,O0009523,,valide,carte,2026-10-12 10:32:37,valeur NULL dans une colonne NOT NULL
+PAY0009554,O9999999,67.01,valide,carte,2026-10-12 11:27:03,order_id absent de la table parente
+PAY0009835,O9999999,819.77,valide,carte,2026-10-12 19:04:28,order_id absent de la table parente
+PAY0009842,O0009842,,valide,carte,2026-10-12 19:21:56,valeur NULL dans une colonne NOT NULL
+PAY0009880,O9999999,35.97,valide,carte,2026-10-12 20:12:54,order_id absent de la table parente
+PAY0009881,O0009881,,valide,carte,2026-10-12 20:13:15,valeur NULL dans une colonne NOT NULL
+PAY0009885,O9999999,533.99,valide,virement,2026-10-12 20:28:28,order_id absent de la table parente
+PAY0010223,O0010223,,valide,carte,2026-10-13 06:36:18,valeur NULL dans une colonne NOT NULL
+PAY0010681,O0010681,,valide,carte,2026-10-13 20:39:40,valeur NULL dans une colonne NOT NULL
+PAY0010881,O9999999,19.48,valide,carte,2026-10-14 02:47:52,order_id absent de la table parente
+PAY0010896,O0010896,,valide,carte,2026-10-14 03:08:06,valeur NULL dans une colonne NOT NULL
+PAY0010975,O9999999,74.28,valide,carte,2026-10-14 05:33:12,order_id absent de la table parente
+PAY0011260,O9999999,236.91,en_cours,carte,2026-10-14 13:48:21,order_id absent de la table parente
+PAY0011313,O9999999,131.48,echoue,paypal,2026-10-14 15:32:15,order_id absent de la table parente
+PAY0011379,O9999999,5.61,valide,virement,2026-10-14 17:29:26,order_id absent de la table parente
+PAY0011558,O0011558,,valide,virement,2026-10-14 22:44:55,valeur NULL dans une colonne NOT NULL
+PAY0011566,O9999999,9.18,valide,carte,2026-10-14 23:16:04,order_id absent de la table parente
+PAY0011592,O9999999,181.84,valide,carte,2026-10-15 00:19:04,order_id absent de la table parente
+PAY0011742,O9999999,110.56,valide,carte,2026-10-15 04:39:27,order_id absent de la table parente
+PAY0011860,O9999999,38.58,valide,carte,2026-10-15 07:48:59,order_id absent de la table parente
+PAY0012081,O0012081,,en_cours,carte,2026-10-15 14:42:13,valeur NULL dans une colonne NOT NULL
+PAY0012265,O9999999,358.15,valide,carte,2026-10-15 19:46:01,order_id absent de la table parente
+PAY0012605,O0012605,,rembourse,carte,2026-10-16 05:51:31,valeur NULL dans une colonne NOT NULL
+PAY0012865,O0012865,,en_cours,carte,2026-10-16 13:37:30,valeur NULL dans une colonne NOT NULL
+PAY0013339,O9999999,20.66,valide,carte,2026-10-17 04:37:53,order_id absent de la table parente
+PAY0013764,O0013764,,valide,carte,2026-10-17 16:55:54,valeur NULL dans une colonne NOT NULL
+PAY0013864,O0013864,,valide,carte,2026-10-17 19:33:43,valeur NULL dans une colonne NOT NULL
+PAY0014376,O0014376,,valide,carte,2026-10-18 10:38:45,valeur NULL dans une colonne NOT NULL
+PAY0014488,O9999999,153.51,valide,carte,2026-10-18 13:35:25,order_id absent de la table parente
+PAY0014652,O0014652,,valide,carte,2026-10-18 17:07:52,valeur NULL dans une colonne NOT NULL
+PAY0015239,O9999999,189.11,valide,paypal,2026-10-19 10:03:56,order_id absent de la table parente
+PAY0015272,O9999999,18.95,valide,paypal,2026-10-19 11:05:49,order_id absent de la table parente
+PAY0015352,O0015352,,valide,carte,2026-10-19 13:42:17,valeur NULL dans une colonne NOT NULL
+PAY0015501,O9999999,180.82,valide,paypal,2026-10-19 18:53:13,order_id absent de la table parente
+PAY0015507,O9999999,397.15,valide,carte,2026-10-19 19:08:33,order_id absent de la table parente
+PAY0015529,O9999999,37.24,valide,virement,2026-10-19 19:40:09,order_id absent de la table parente
+PAY0015649,O9999999,106.55,valide,carte,2026-10-19 23:18:44,order_id absent de la table parente
+PAY0015988,O9999999,52.53,valide,carte,2026-10-20 09:40:32,order_id absent de la table parente
+PAY0016068,O9999999,47.84,valide,paypal,2026-10-20 11:51:54,order_id absent de la table parente
+PAY0016106,O9999999,60.48,valide,carte,2026-10-20 13:00:22,order_id absent de la table parente
+PAY0016192,O0016192,,valide,carte,2026-10-20 15:42:12,valeur NULL dans une colonne NOT NULL
+PAY0016196,O9999999,6.56,valide,carte,2026-10-20 15:47:29,order_id absent de la table parente
+PAY0016256,O9999999,72.75,valide,paypal,2026-10-20 17:47:46,order_id absent de la table parente
+PAY0016357,O0016357,,valide,carte,2026-10-20 20:59:23,valeur NULL dans une colonne NOT NULL
+PAY0016541,O0016541,,valide,carte,2026-10-21 02:41:13,valeur NULL dans une colonne NOT NULL
+PAY0016630,O0016630,,valide,carte,2026-10-21 05:30:45,valeur NULL dans une colonne NOT NULL
+PAY0016679,O9999999,26.64,valide,carte,2026-10-21 06:58:21,order_id absent de la table parente
+PAY0016697,O0016697,,echoue,carte,2026-10-21 07:37:52,valeur NULL dans une colonne NOT NULL
+PAY0016779,O0016779,,valide,carte,2026-10-21 10:15:38,valeur NULL dans une colonne NOT NULL
+PAY0016907,O0016907,,valide,carte,2026-10-21 13:53:37,valeur NULL dans une colonne NOT NULL
+PAY0016944,O0016944,,valide,paypal,2026-10-21 15:08:43,valeur NULL dans une colonne NOT NULL
+PAY0017000,O9999999,132.14,valide,carte,2026-10-21 16:49:25,order_id absent de la table parente
+PAY0017440,O0017440,,echoue,carte,2026-10-22 05:59:29,valeur NULL dans une colonne NOT NULL
+PAY0017695,O9999999,175.06,valide,carte,2026-10-22 14:06:37,order_id absent de la table parente
+PAY0017779,O9999999,125.85,valide,carte,2026-10-22 17:06:43,order_id absent de la table parente
+PAY0017828,O9999999,29.85,valide,paypal,2026-10-22 18:15:44,order_id absent de la table parente
+PAY0017988,O9999999,102.78,valide,paypal,2026-10-22 23:09:14,order_id absent de la table parente
+PAY0018108,O0018108,,valide,carte,2026-10-23 02:13:39,valeur NULL dans une colonne NOT NULL
+PAY0018284,O9999999,85.12,valide,carte,2026-10-23 07:03:39,order_id absent de la table parente
+PAY0018561,O0018561,,valide,paypal,2026-10-23 14:43:51,valeur NULL dans une colonne NOT NULL
+PAY0018626,O0018626,,valide,carte,2026-10-23 16:24:21,valeur NULL dans une colonne NOT NULL
+PAY0018716,O9999999,539.0,valide,carte,2026-10-23 18:52:09,order_id absent de la table parente
+PAY0018778,O9999999,150.59,valide,carte,2026-10-23 20:47:48,order_id absent de la table parente
+PAY0019133,O0019133,,valide,carte,2026-10-24 07:09:03,valeur NULL dans une colonne NOT NULL
+PAY0019218,O9999999,178.79,valide,carte,2026-10-24 09:58:06,order_id absent de la table parente
+PAY0019635,O9999999,381.23,valide,carte,2026-10-24 21:57:41,order_id absent de la table parente
+PAY0019646,O9999999,19.26,valide,carte,2026-10-24 22:11:24,order_id absent de la table parente
+PAY0019852,O0019852,,valide,carte,2026-10-25 04:07:15,valeur NULL dans une colonne NOT NULL
+PAY0019852,O0019852,,valide,carte,2026-10-25 04:07:15,valeur NULL dans une colonne NOT NULL
+PAY0020152,O9999999,578.34,echoue,carte,2026-10-25 12:33:20,order_id absent de la table parente
+PAY0020366,O9999999,215.13,valide,carte,2026-10-25 19:27:30,order_id absent de la table parente
+PAY0020438,O0020438,,valide,carte,2026-10-25 21:42:36,valeur NULL dans une colonne NOT NULL
+PAY0020895,O0020895,,en_cours,carte,2026-10-26 10:28:22,valeur NULL dans une colonne NOT NULL
+PAY0021090,O9999999,230.45,valide,carte,2026-10-26 17:00:57,order_id absent de la table parente
+PAY0021662,O0021662,,valide,paypal,2026-10-27 10:12:38,valeur NULL dans une colonne NOT NULL
+PAY0022730,O0022730,,valide,paypal,2026-10-28 17:18:59,valeur NULL dans une colonne NOT NULL
+PAY0023229,O0023229,,valide,virement,2026-10-29 08:05:15,valeur NULL dans une colonne NOT NULL
+PAY0023316,O0023316,,valide,carte,2026-10-29 10:30:59,valeur NULL dans une colonne NOT NULL
+PAY0023901,O0023901,,valide,carte,2026-10-30 03:16:22,valeur NULL dans une colonne NOT NULL
+PAY0023952,O0023952,,en_cours,carte,2026-10-30 04:37:10,valeur NULL dans une colonne NOT NULL
+PAY0023986,O0023986,,valide,carte,2026-10-30 06:04:24,valeur NULL dans une colonne NOT NULL
+PAY0024242,O9999999,22.35,valide,carte,2026-10-30 14:04:10,order_id absent de la table parente
+PAY0024586,O9999999,121.7,valide,carte,2026-10-31 00:29:55,order_id absent de la table parente
+PAY0024835,O9999999,68.16,valide,paypal,2026-10-31 08:02:56,order_id absent de la table parente
+PAY0024935,O0024935,,valide,carte,2026-10-31 10:33:50,valeur NULL dans une colonne NOT NULL
+PAY0025121,O9999999,55.16,valide,carte,2026-10-31 15:48:43,order_id absent de la table parente
+PAY0025289,O9999999,844.1,en_cours,carte,2026-10-31 20:30:28,order_id absent de la table parente
+PAY0025329,O9999999,983.46,valide,carte,2026-10-31 21:46:23,order_id absent de la table parente
+PAY0025428,O9999999,41.38,valide,paypal,2026-11-01 00:41:42,order_id absent de la table parente
+PAY0025513,O9999999,13.44,valide,carte,2026-11-01 02:49:17,order_id absent de la table parente
+PAY0025602,O0025602,,valide,carte,2026-11-01 05:50:24,valeur NULL dans une colonne NOT NULL
+PAY0025715,O0025715,,valide,carte,2026-11-01 09:20:26,valeur NULL dans une colonne NOT NULL
+PAY0025962,O0025962,,valide,carte,2026-11-01 16:29:38,valeur NULL dans une colonne NOT NULL
+PAY0026085,O9999999,99.24,valide,paypal,2026-11-01 20:23:45,order_id absent de la table parente
+PAY0026093,O9999999,49.6,valide,carte,2026-11-01 20:38:23,order_id absent de la table parente
+PAY0026099,O0026099,,valide,paypal,2026-11-01 20:42:05,valeur NULL dans une colonne NOT NULL
+PAY0026757,O9999999,105.82,valide,carte,2026-11-02 16:52:19,order_id absent de la table parente
+PAY0027158,O9999999,150.44,valide,carte,2026-11-03 05:07:11,order_id absent de la table parente
+PAY0027463,O9999999,311.94,valide,carte,2026-11-03 13:53:11,order_id absent de la table parente
+PAY0027796,O9999999,128.34,valide,carte,2026-11-04 00:00:20,order_id absent de la table parente
+PAY0027864,O0027864,,valide,carte,2026-11-04 01:57:34,valeur NULL dans une colonne NOT NULL
+PAY0027919,O0027919,,valide,carte,2026-11-04 03:39:25,valeur NULL dans une colonne NOT NULL
+PAY0028081,O9999999,17.51,valide,carte,2026-11-04 07:55:36,order_id absent de la table parente
+PAY0028180,O9999999,34.7,valide,carte,2026-11-04 10:55:06,order_id absent de la table parente
+PAY0028348,O0028348,,valide,paypal,2026-11-04 15:48:37,valeur NULL dans une colonne NOT NULL
+PAY0029257,O9999999,32.93,valide,carte,2026-11-05 17:17:21,order_id absent de la table parente
+PAY0029270,O9999999,196.44,valide,paypal,2026-11-05 17:30:36,order_id absent de la table parente
+PAY0029310,O9999999,51.51,valide,carte,2026-11-05 18:55:49,order_id absent de la table parente
+PAY0029494,O9999999,72.03,valide,carte,2026-11-06 00:22:22,order_id absent de la table parente
+PAY0029639,O9999999,101.5,valide,paypal,2026-11-06 04:44:14,order_id absent de la table parente
+PAY0029926,O9999999,44.96,valide,carte,2026-11-06 13:12:59,order_id absent de la table parente
+PAY0030245,O9999999,123.01,valide,carte,2026-11-06 22:34:44,order_id absent de la table parente
+PAY0030300,O9999999,39.17,valide,paypal,2026-11-07 00:20:26,order_id absent de la table parente
+PAY0030425,O0030425,,echoue,carte,2026-11-07 03:33:52,valeur NULL dans une colonne NOT NULL
+PAY0030430,O0030430,,echoue,carte,2026-11-07 03:38:04,valeur NULL dans une colonne NOT NULL
+PAY0030519,O9999999,249.54,valide,carte,2026-11-07 06:11:22,order_id absent de la table parente
+PAY0030540,O9999999,79.6,valide,carte,2026-11-07 06:37:51,order_id absent de la table parente
+PAY0030542,O9999999,111.81,valide,carte,2026-11-07 06:50:01,order_id absent de la table parente
+PAY0030803,O9999999,86.64,echoue,carte,2026-11-07 14:55:22,order_id absent de la table parente
+PAY0030803,O9999999,86.64,echoue,carte,2026-11-07 14:55:22,order_id absent de la table parente
+PAY0030837,O0030837,,valide,virement,2026-11-07 15:40:24,valeur NULL dans une colonne NOT NULL
+PAY0031065,O0031065,,en_cours,carte,2026-11-07 22:45:44,valeur NULL dans une colonne NOT NULL
+PAY0031229,O9999999,31.8,valide,paypal,2026-11-08 03:32:51,order_id absent de la table parente
+PAY0031303,O9999999,110.96,valide,carte,2026-11-08 05:36:45,order_id absent de la table parente
+PAY0031467,O9999999,177.06,echoue,carte,2026-11-08 10:08:19,order_id absent de la table parente
+PAY0031557,O0031557,,valide,paypal,2026-11-08 13:00:50,valeur NULL dans une colonne NOT NULL
+PAY0031752,O0031752,,valide,carte,2026-11-08 19:22:46,valeur NULL dans une colonne NOT NULL
+PAY0031802,O9999999,270.39,valide,carte,2026-11-08 20:39:31,order_id absent de la table parente
+PAY0031909,O9999999,13.09,valide,carte,2026-11-08 23:58:21,order_id absent de la table parente
+PAY0032065,O9999999,185.52,valide,carte,2026-11-09 04:39:59,order_id absent de la table parente
+PAY0032091,O0032091,,valide,paypal,2026-11-09 05:29:56,valeur NULL dans une colonne NOT NULL
+PAY0032439,O0032439,,valide,carte,2026-11-09 16:10:34,valeur NULL dans une colonne NOT NULL
+PAY0032771,O0032771,,valide,carte,2026-11-10 01:21:20,valeur NULL dans une colonne NOT NULL
+PAY0033030,O9999999,128.63,valide,carte,2026-11-10 09:16:07,order_id absent de la table parente
+PAY0033063,O0033063,,valide,carte,2026-11-10 10:04:00,valeur NULL dans une colonne NOT NULL
+PAY0033209,O0033209,,valide,carte,2026-11-10 14:35:46,valeur NULL dans une colonne NOT NULL
+PAY0033443,O0033443,,valide,paypal,2026-11-10 20:52:39,valeur NULL dans une colonne NOT NULL
+PAY0033587,O9999999,268.8,valide,carte,2026-11-11 01:11:05,order_id absent de la table parente
+PAY0033845,O0033845,,en_cours,carte,2026-11-11 08:04:30,valeur NULL dans une colonne NOT NULL
+PAY0034204,O0034204,,valide,carte,2026-11-11 19:23:07,valeur NULL dans une colonne NOT NULL
+PAY0034295,O9999999,19.5,valide,carte,2026-11-11 22:22:25,order_id absent de la table parente
+PAY0034622,O0034622,,valide,paypal,2026-11-12 08:37:01,valeur NULL dans une colonne NOT NULL
+PAY0034637,O0034637,,en_cours,carte,2026-11-12 09:00:09,valeur NULL dans une colonne NOT NULL
+PAY0034651,O9999999,167.04,valide,paypal,2026-11-12 09:14:13,order_id absent de la table parente
+PAY0034813,O0034813,,valide,paypal,2026-11-12 13:33:09,valeur NULL dans une colonne NOT NULL
+PAY0034857,O9999999,159.85,valide,paypal,2026-11-12 14:59:45,order_id absent de la table parente
+PAY0034859,O9999999,517.51,valide,carte,2026-11-12 15:05:11,order_id absent de la table parente
+PAY0035001,O0035001,,valide,carte,2026-11-12 19:26:20,valeur NULL dans une colonne NOT NULL
+PAY0035701,O9999999,19.72,valide,carte,2026-11-13 15:30:34,order_id absent de la table parente
+PAY0036018,O9999999,12.97,valide,carte,2026-11-14 01:38:26,order_id absent de la table parente
+PAY0036390,O0036390,,valide,carte,2026-11-14 12:45:46,valeur NULL dans une colonne NOT NULL
+PAY0037029,O9999999,40.71,valide,carte,2026-11-15 07:07:43,order_id absent de la table parente
+PAY0037202,O0037202,,valide,carte,2026-11-15 11:44:42,valeur NULL dans une colonne NOT NULL
+PAY0037353,O9999999,37.39,valide,carte,2026-11-15 15:42:44,order_id absent de la table parente
+PAY0037522,O9999999,75.08,valide,carte,2026-11-15 20:55:50,order_id absent de la table parente
+PAY0038210,O9999999,73.7,valide,virement,2026-11-16 15:49:28,order_id absent de la table parente
+PAY0038827,O9999999,13.62,valide,carte,2026-11-17 11:26:39,order_id absent de la table parente
+PAY0038959,O9999999,166.94,valide,paypal,2026-11-17 15:19:41,order_id absent de la table parente
+PAY0039072,O9999999,73.38,valide,carte,2026-11-17 18:29:17,order_id absent de la table parente
+PAY0039513,O9999999,67.79,valide,paypal,2026-11-18 08:10:56,order_id absent de la table parente
+PAY0039815,O9999999,170.76,valide,paypal,2026-11-18 17:16:09,order_id absent de la table parente
+PAY0039846,O0039846,,valide,carte,2026-11-18 18:33:32,valeur NULL dans une colonne NOT NULL
+PAY0039901,O0039901,,valide,carte,2026-11-18 20:15:01,valeur NULL dans une colonne NOT NULL
+PAY0039969,O0039969,,valide,carte,2026-11-18 22:24:45,valeur NULL dans une colonne NOT NULL
+PAY0040463,O9999999,58.4,valide,carte,2026-11-19 12:19:55,order_id absent de la table parente
+PAY0040562,O0040562,,valide,carte,2026-11-19 15:14:05,valeur NULL dans une colonne NOT NULL
+PAY0040785,O0040785,,valide,paypal,2026-11-19 21:31:28,valeur NULL dans une colonne NOT NULL
+PAY0041393,O0041393,,valide,paypal,2026-11-20 14:42:55,valeur NULL dans une colonne NOT NULL
+PAY0042376,O0042376,,rembourse,paypal,2026-11-21 20:17:30,valeur NULL dans une colonne NOT NULL
+PAY0042381,O9999999,165.37,valide,carte,2026-11-21 20:21:07,order_id absent de la table parente
+PAY0043953,O0043953,,valide,carte,2026-11-23 17:35:31,valeur NULL dans une colonne NOT NULL
+PAY0044195,O0044195,,valide,carte,2026-11-24 01:21:31,valeur NULL dans une colonne NOT NULL
+PAY0044319,O9999999,128.34,valide,paypal,2026-11-24 04:54:26,order_id absent de la table parente
+PAY0044430,O9999999,11.4,valide,carte,2026-11-24 07:58:03,order_id absent de la table parente
+PAY0044796,O9999999,195.59,valide,carte,2026-11-24 18:32:44,order_id absent de la table parente
+PAY0045419,O9999999,54.94,valide,carte,2026-11-25 13:00:34,order_id absent de la table parente
+PAY0045557,O0045557,,valide,carte,2026-11-25 16:45:13,valeur NULL dans une colonne NOT NULL
+PAY0046078,O0046078,,valide,paypal,2026-11-26 07:22:06,valeur NULL dans une colonne NOT NULL
+PAY0046666,O0046666,,valide,carte,2026-11-27 00:12:14,valeur NULL dans une colonne NOT NULL
+PAY0046723,O9999999,143.49,valide,paypal,2026-11-27 01:48:11,order_id absent de la table parente
+PAY0046901,O0046901,,valide,carte,2026-11-27 07:19:28,valeur NULL dans une colonne NOT NULL
+PAY0046931,O9999999,277.38,valide,paypal,2026-11-27 08:23:44,order_id absent de la table parente
+PAY0047156,O0047156,,valide,carte,2026-11-27 15:04:17,valeur NULL dans une colonne NOT NULL
+PAY0047163,O0047163,,valide,virement,2026-11-27 15:18:18,valeur NULL dans une colonne NOT NULL
+PAY0047321,O9999999,53.0,valide,carte,2026-11-27 19:42:05,order_id absent de la table parente
+PAY0047493,O0047493,,valide,carte,2026-11-28 00:18:19,valeur NULL dans une colonne NOT NULL
+PAY0047631,O0047631,,valide,carte,2026-11-28 04:03:33,valeur NULL dans une colonne NOT NULL
+PAY0047964,O9999999,151.88,valide,carte,2026-11-28 14:38:02,order_id absent de la table parente
+PAY0048022,O9999999,47.18,valide,carte,2026-11-28 15:59:16,order_id absent de la table parente
+PAY0048129,O0048129,,valide,paypal,2026-11-28 18:45:07,valeur NULL dans une colonne NOT NULL
+PAY0048290,O0048290,,valide,virement,2026-11-28 23:31:31,valeur NULL dans une colonne NOT NULL
+PAY0048916,O0048916,,valide,carte,2026-11-29 17:51:26,valeur NULL dans une colonne NOT NULL
+PAY0048963,O9999999,110.56,valide,carte,2026-11-29 19:04:53,order_id absent de la table parente
+PAY0049055,O0049055,,en_cours,carte,2026-11-29 21:37:13,valeur NULL dans une colonne NOT NULL
+PAY0049406,O9999999,8.56,valide,carte,2026-11-30 07:32:54,order_id absent de la table parente
+PAY0049409,O0049409,,valide,paypal,2026-11-30 07:41:02,valeur NULL dans une colonne NOT NULL
+PAY0049426,O0049426,,valide,carte,2026-11-30 08:07:20,valeur NULL dans une colonne NOT NULL
+PAY0049587,O0049587,,valide,virement,2026-11-30 12:17:03,valeur NULL dans une colonne NOT NULL
