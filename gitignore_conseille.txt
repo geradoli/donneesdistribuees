@@ -1,0 +1,5 @@
+donnees_brutes/
+donnees_*/
+flux/
+*.parquet
+.env

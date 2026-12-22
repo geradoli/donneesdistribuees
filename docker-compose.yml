@@ -1,0 +1,25 @@
+version: '3.8'
+services:
+  cassandra:
+    image: cassandra:5
+    container_name: cassandra
+    ports:
+      - "9042:9042"
+    environment:
+      - CASSANDRA_CLUSTER_NAME=ecommerce
+    volumes:
+      - cassandra_data:/var/lib/cassandra
+      - ./scripts:/scripts 
+  cockroachdb:
+    image: cockroachdb/cockroach:latest
+    container_name: cockroachdb
+    command: start-single-node --insecure
+    ports:
+      - "26257:26257"
+      - "8080:8080"
+    volumes:
+      - cockroach_data:/cockroach/cockroach-data
+
+volumes:
+  cassandra_data:
+  cockroach_data:

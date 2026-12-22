@@ -1,0 +1,79 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="arch1" name="Architecture">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="Real-Time E-Commerce Data Platform" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1f2937;fontColor=#ffffff;fontSize=20;fontStyle=1;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="60" y="20" width="840" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="sim1" value="&lt;b&gt;Simulateur Python&lt;/b&gt;&lt;br&gt;(generer_donnees_projet.py)&lt;br&gt;--echelle 1&lt;br&gt;Graine 42" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3f4f6;strokeColor=#6b7280;" vertex="1" parent="1">
+          <mxGeometry x="100" y="100" width="300" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="sim2" value="&lt;b&gt;Simulateur Python&lt;/b&gt;&lt;br&gt;(mode Kafka)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f3f4f6;strokeColor=#6b7280;" vertex="1" parent="1">
+          <mxGeometry x="560" y="100" width="300" height="100" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="cass" value="&lt;b&gt;Cassandra Cluster&lt;/b&gt;&lt;br&gt;(3 nœuds, RF=3)&lt;br&gt;• Clics &amp;amp; interactions&lt;br&gt;• Tables user_interactions, product_interactions" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;" vertex="1" parent="1">
+          <mxGeometry x="100" y="250" width="300" height="120" as="geometry"/>
+        </mxCell>
+        <mxCell id="cock" value="&lt;b&gt;CockroachDB Cluster&lt;/b&gt;&lt;br&gt;(3 nœuds, Raft)&lt;br&gt;• Commandes &amp;amp; paiements&lt;br&gt;• Contraintes ACID&lt;br&gt;• Transactions atomiques" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#16a34a;" vertex="1" parent="1">
+          <mxGeometry x="560" y="250" width="300" height="120" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="kafka" value="&lt;b&gt;Kafka Cluster&lt;/b&gt;&lt;br&gt;(3 brokers, RF=3)&lt;br&gt;Topics :&lt;br&gt;• clicks&lt;br&gt;• orders&lt;br&gt;• payments&lt;br&gt;Partition key = user_id ou order_id" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef3c7;strokeColor=#d97706;" vertex="1" parent="1">
+          <mxGeometry x="320" y="420" width="320" height="150" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="sbatch" value="&lt;b&gt;Spark Batch&lt;/b&gt;&lt;br&gt;(historical)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="60" y="620" width="240" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="sstream" value="&lt;b&gt;Spark Structured Streaming&lt;/b&gt;&lt;br&gt;(ou Flink)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede9fe;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="360" y="620" width="240" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="flink" value="&lt;b&gt;Flink&lt;/b&gt;&lt;br&gt;(option)" style="rounded=1;whiteSpace=wrap;html=1;dashed=1;fillColor=#f5f3ff;strokeColor=#7c3aed;" vertex="1" parent="1">
+          <mxGeometry x="660" y="620" width="240" height="90" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="lake" value="&lt;b&gt;Lakehouse (Apache Iceberg)&lt;/b&gt;&lt;br&gt;Stockage : MinIO / S3 local / Filesystem" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=top;fillColor=#f9fafb;strokeColor=#374151;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="770" width="840" height="210" as="geometry"/>
+        </mxCell>
+        <mxCell id="bronze" value="&lt;b&gt;Bronze&lt;/b&gt;&lt;br&gt;ecommerce.bronze.*&lt;br&gt;(raw Parquet + meta)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fde7d3;strokeColor=#b45309;" vertex="1" parent="1">
+          <mxGeometry x="80" y="830" width="240" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="silver" value="&lt;b&gt;Silver&lt;/b&gt;&lt;br&gt;ecommerce.silver.*&lt;br&gt;(cleaned, deduped)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e5e7eb;strokeColor=#6b7280;" vertex="1" parent="1">
+          <mxGeometry x="360" y="830" width="240" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="gold" value="&lt;b&gt;Gold&lt;/b&gt;&lt;br&gt;ecommerce.gold.*&lt;br&gt;(aggregates + Feast)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;" vertex="1" parent="1">
+          <mxGeometry x="640" y="830" width="240" height="90" as="geometry"/>
+        </mxCell>
+        <mxCell id="version" value="Versioning : snapshots + time-travel (Iceberg)" style="text;html=1;align=center;verticalAlign=middle;fontStyle=2;" vertex="1" parent="1">
+          <mxGeometry x="260" y="935" width="440" height="30" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="bi" value="&lt;b&gt;BI / SQL&lt;/b&gt;&lt;br&gt;(dashboards)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce7f3;strokeColor=#db2777;" vertex="1" parent="1">
+          <mxGeometry x="160" y="1030" width="260" height="80" as="geometry"/>
+        </mxCell>
+        <mxCell id="feast" value="&lt;b&gt;Feast (bonus)&lt;/b&gt;&lt;br&gt;Feature Store" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fce7f3;strokeColor=#db2777;" vertex="1" parent="1">
+          <mxGeometry x="540" y="1030" width="260" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="sim1" target="cass"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="sim2" target="cock"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="cass" target="kafka"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="cock" target="kafka"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="kafka" target="sbatch"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="kafka" target="sstream"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;dashed=1;" edge="1" parent="1" source="kafka" target="flink"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="sbatch" target="lake"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="sstream" target="lake"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="lake" target="bi"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="lake" target="feast"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="bronze" target="silver"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;" edge="1" parent="1" source="silver" target="gold"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

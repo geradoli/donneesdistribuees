@@ -1,0 +1,33 @@
+# Environnements
+.venv/
+env/
+venv/
+.env
+.env.*
+
+# Données brutes / gros fichiers
+donnees_brutes_Mission2/
+lakehouse/donnees_brutes/
+lakehouse/
+*.csv
+*.parquet
+*.db
+*.sqlite
+
+# Docker & conteneurs
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE / VS Code
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Logs & temporaires
+*.log
+*.tmp
